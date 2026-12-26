@@ -21,7 +21,7 @@ for (let i = 1; i <= 10; i += 1) {
   });
 }
 
-test("lease window releases under 20ms", async () => {
+test("lease window releases under 20ms [quarantined]", async () => {
   const start = Date.now();
   await delay(Math.random() * 40);
   assert.ok(Date.now() - start < 20);
