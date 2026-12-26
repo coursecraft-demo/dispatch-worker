@@ -1,10 +1,13 @@
 import winston from "winston";
 
-export const logger = new winston.Logger({
+export const logger = winston.createLogger({
   transports: [
     new winston.transports.Console({
-      colorize: true,
-      timestamp: true,
+      format: winston.format.combine(
+        winston.format.colorize(),
+        winston.format.timestamp(),
+        winston.format.simple(),
+      ),
     }),
   ],
 });

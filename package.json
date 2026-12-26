@@ -8,7 +8,7 @@
     "test": "node --test --test-skip-pattern=quarantined test/worker.test.mjs"
   },
   "dependencies": {
-    "winston": "2.4.7"
+    "winston": "^3.19.0"
   },
   "devDependencies": {
     "typescript": "5.9.3"
